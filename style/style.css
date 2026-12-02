@@ -1,0 +1,33 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            color: #12335a;
+        }
+        form {
+            max-width: 400px;
+            padding: 20px;
+            border: 1px solid #377786;
+            border-radius: 5px;
+        }
+        input:not([type="checkbox"]), select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #1b1313;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+        input[type="checkbox"] {
+            width: auto;
+            margin: 0 5px 0 0;
+        }
+        button {
+            background-color: #43a98c;
+            color: white;
+            border: none;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
